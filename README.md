@@ -1,4 +1,5 @@
-# Smart Building Energy Intelligence
+# WHETHER PREDICTION AND ANALYSIS 
+
 
 ML-powered energy forecasting and anomaly detection dashboard using your existing `smart_building_energy_data.csv`.
 
